@@ -78,19 +78,11 @@ Once the container is running, open:
 
 http://localhost:8000/docs
 
-## Planned Development
+## Next step: Papyrus RAG Lab
 
-- Accept JSON requests through POST endpoints
-- Document ingestion and text extraction
-- Text chunking and embedding generation
-- Vector search with Qdrant
-- Retrieval-Augmented Generation (RAG) pipeline
-- Docker Compose for multi-service deployment
-- Configuration and deployment for local or internal environments
+This repository is the first Docker + FastAPI exercise. It intentionally stops at two endpoints and does not include document ingestion, retrieval, or a language model.
 
-## Project Status
-
-**In progress.** This repository is being developed incrementally as a practical learning and engineering project.
+For the end-to-end implementation, see [Papyrus RAG Lab](https://github.com/ho3eincloner/papyrus-rag-lab): local document ingestion, multilingual retrieval, Qwen-generated answers with citations, and a Persian React UI, all wired together with Docker Compose.
 
 ## License
 
